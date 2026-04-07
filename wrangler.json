@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "gfernandes",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "e7dc97cf-bf93-41bd-80b3-9da17d1a944d",
+			"database_name": "bancodedados"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
